@@ -1,7 +1,7 @@
 (footprint "BatteryHolder_Keystone_1060_1x2032_HandSoldering"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "http://www.keyelco.com/product-pdf.cfm?p=726")
 	(tags "CR2032 BR2032 BatteryHolder Battery")
@@ -23,18 +23,6 @@
 		(effects
 			(font
 				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "29fa8f49-9331-4ef5-9091-f3153d76c6b4")
-		(effects
-			(font
-				(size 1.27 1.27)
 				(thickness 0.15)
 			)
 		)
@@ -235,8 +223,8 @@
 		(uuid "b2362c0c-49e8-4cb6-978d-f8e084f9ddc6")
 	)
 	(fp_line
-		(start -16.45 2.3)
-		(end -16.45 -2.3)
+		(start -17.5 2.3)
+		(end -17.5 -2.3)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -256,7 +244,7 @@
 	)
 	(fp_line
 		(start -14.7 -2.3)
-		(end -16.45 -2.3)
+		(end -17.5 -2.3)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -276,7 +264,7 @@
 	)
 	(fp_line
 		(start -14.7 2.3)
-		(end -16.45 2.3)
+		(end -17.5 2.3)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -406,7 +394,7 @@
 	)
 	(fp_line
 		(start 14.7 -2.3)
-		(end 16.45 -2.3)
+		(end 17.5 -2.3)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -435,8 +423,8 @@
 		(uuid "28ca5476-a668-44b7-acc2-c2fa128664b4")
 	)
 	(fp_line
-		(start 16.45 -2.3)
-		(end 16.45 2.3)
+		(start 17.5 -2.3)
+		(end 17.5 2.3)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -445,7 +433,7 @@
 		(uuid "7a5e1ce2-e849-4608-8088-100b155a6873")
 	)
 	(fp_line
-		(start 16.45 2.3)
+		(start 17.5 2.3)
 		(end 14.7 2.3)
 		(stroke
 			(width 0.05)
@@ -620,15 +608,16 @@
 	(pad "1" smd rect
 		(at -14.65 0 180)
 		(size 5 3.6)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "2c91cc91-ea2d-4239-92e6-7e291477d1ba")
 	)
 	(pad "2" smd rect
 		(at 14.65 0 180)
 		(size 5 3.6)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "c74eb745-743e-49fc-ac0f-af2befab41a6")
 	)
+	(embedded_fonts no)
 	(model "${KISYS3DMOD}/Battery.3dshapes/BatteryHolder_Keystone_1060_1x2032.wrl"
 		(offset
 			(xyz 0 0 0)

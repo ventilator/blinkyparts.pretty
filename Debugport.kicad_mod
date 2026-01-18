@@ -54,6 +54,17 @@
 		)
 	)
 	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_rect
+		(start -1 3.5)
+		(end 1 13.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2826febc-842b-42c9-85c5-4ccea7d6171e")
+	)
 	(fp_text user "GND"
 		(at 1 13 0)
 		(unlocked yes)

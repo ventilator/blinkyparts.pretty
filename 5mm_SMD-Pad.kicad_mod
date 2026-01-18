@@ -50,6 +50,17 @@
 		)
 	)
 	(attr through_hole)
+	(fp_rect
+		(start -2 1.5)
+		(end 2.5 7.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1a126127-02d9-4a10-a4a9-7042f4811564")
+	)
 	(fp_text user "+"
 		(at 3 4.25 0)
 		(layer "F.SilkS")
